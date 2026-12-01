@@ -1,0 +1,46 @@
+*{
+
+    font-family: "lucida Sans" "lucida Sans";
+}
+ .titulo {
+            color: red;
+        }
+
+        a{
+            cursor: hand;
+        }
+
+
+        h1,h2,h3{
+
+            text-decoration: underline;
+        }
+
+    main h2{
+        color:cornflowerblue
+    }
+
+    #cabecera{
+        background-color: darkgray;
+    }
+
+    section>p{
+        font-weight: bold;
+    }
+
+    h2+p{
+        color: aqua;
+    }
+
+    input [ checked ]{
+        border: 2px  solid fuchsia;
+
+    }
+    
+    input [ name ="dni" ]{
+background-color: blueviolet;
+    }
+
+    h2:hover{
+        color: blue;
+    }
