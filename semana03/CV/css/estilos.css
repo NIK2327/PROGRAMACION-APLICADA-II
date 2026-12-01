@@ -1,0 +1,29 @@
+:root {
+  --navy: #12243c;
+  --navy-deep: #0b192b;
+  --accent: #a5ead7;
+  --bs-body-color: #1b3047;
+  --bs-body-bg: #f8fafc;
+  --bs-body-font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+html { scroll-padding-top: 76px; }
+body { line-height: 1.65; }
+.navbar, .site-footer { background: var(--navy-deep); }
+.navbar-brand { display: flex; align-items: center; gap: .65rem; }
+.brand-mark { display: inline-grid; place-items: center; width: 2.25rem; height: 2.25rem; background: var(--accent); color: var(--navy); border-radius: .6rem; font-size: .95rem; }
+.hero { background: linear-gradient(115deg, #12243c, #173c50); color: #fff; }
+.hero-subtitle, .contact .eyebrow { color: var(--accent); }
+.hero-copy { color: #d0e0e9; }
+.hero-badge { color: var(--accent); background: #254a58; letter-spacing: .055em; white-space: normal; }
+.portrait-card { max-width: 325px; background: rgba(255,255,255,.075); border: 1px solid #60808c; }
+.portrait { width: 205px; height: 250px; object-fit: cover; object-position: center; }
+.btn-accent { --bs-btn-bg: #a5ead7; --bs-btn-color: #112b35; --bs-btn-border-color: #a5ead7; --bs-btn-hover-bg: #d0f6e9; --bs-btn-hover-color: #112b35; --bs-btn-hover-border-color: #d0f6e9; --bs-btn-active-bg: #89d4bf; --bs-btn-active-color: #112b35; --bs-btn-active-border-color: #89d4bf; --bs-btn-focus-shadow-rgb: 165,234,215; font-weight: 650; }
+.section-light { background: #eef3f7; }
+.eyebrow { font-size: .78rem; letter-spacing: .12em; font-weight: 750; color: #17655b; }
+.card { background: #fff; }
+.experience-card { border: 0; border-left: 4px solid #388a80; }
+.skill { background: #e0f1ec; color: #15574e; font-size: .95rem; font-weight: 600; padding: .8rem 1.05rem; white-space: normal; }
+.contact { background: #18364b; color: #fff; }
+.site-footer { color: #d0e0e9; }
+.skip-link { position: absolute; z-index: 1100; background: #fff; color: #12243c; padding: .5rem; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
