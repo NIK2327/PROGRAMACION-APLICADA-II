@@ -24,12 +24,6 @@ Este repositorio reúne las prácticas, ejercicios y proyectos desarrollados dur
 
 Su propósito es registrar mi progreso académico y aplicar los conocimientos de programación y desarrollo web mediante la creación de páginas web, el uso de frameworks de diseño adaptable y el control de versiones con Git y GitHub.
 
-## Objetivos
-
-- Aplicar los fundamentos de HTML5, CSS3 y JavaScript en proyectos web.
-- Utilizar Bootstrap 5 para desarrollar interfaces adaptables a distintos dispositivos.
-- Organizar el código fuente y los recursos de cada práctica.
-- Emplear Git y GitHub para gestionar versiones y documentar los avances académicos.
 
 ## Tecnologías y herramientas
 
@@ -42,57 +36,9 @@ Su propósito es registrar mi progreso académico y aplicar los conocimientos de
 | Visual Studio Code | Edición y organización del código fuente. |
 | Git y GitHub | Control de versiones y alojamiento del repositorio. |
 
-## Organización del repositorio
-
-```text
-PROGRAMACION-APLICADA-II/
-├── semana02/           # Prácticas de la segunda semana
-├── semana03/           # Prácticas de la tercera semana
-│   ├── CV/             # Landing page del currículum vitae
-│   │   ├── css/
-│   │   ├── img/
-│   │   ├── js/
-│   │   ├── vendor/
-│   │   ├── index.html
-│   │   └── README.md
-│   ├── curso.html
-│   ├── index.html
-│   └── ...             # Recursos adicionales
-└── README.md           # Documentación general del repositorio
-```
-
 La estructura se ampliará conforme se desarrollen nuevas prácticas y proyectos de la asignatura.
 
-## Proyectos y prácticas
 
-| Semana | Contenido |
-| --- | --- |
-| [Semana 02](./semana02/) | Prácticas y ejercicios de la segunda semana. |
-| [Semana 03](./semana03/) | Prácticas de desarrollo web y uso de Bootstrap. |
-| [CV personal](./semana03/CV/) | Landing page curricular creada con HTML5, CSS, JavaScript y Bootstrap 5. |
-
-### Landing page del CV
-
-El proyecto presenta mi perfil personal y profesional, formación académica, experiencia laboral, habilidades y sección de contacto. Utiliza componentes de Bootstrap 5 como Navbar, Grid, Cards, Badges y Buttons para ofrecer una interfaz adaptable a computadoras, tablets y celulares.
-
-[Ver código del proyecto CV](./semana03/CV/index.html) · [Documentación del proyecto](./semana03/CV/README.md)
-
-## Cómo ejecutar los proyectos
-
-1. Clonar el repositorio:
-
-   ```bash
-   git clone https://github.com/NIK2327/PROGRAMACION-APLICADA-II.git
-   ```
-
-2. Abrir el proyecto en Visual Studio Code:
-
-   ```bash
-   cd PROGRAMACION-APLICADA-II
-   code .
-   ```
-
-3. Ingresar a la carpeta de la práctica correspondiente y abrir su archivo `index.html` en el navegador. Opcionalmente, utilizar la extensión Live Server de Visual Studio Code.
 
 ## Autor
 
